@@ -1,0 +1,6 @@
+dash==4.4.1
+dash-bootstrap-components
+dash-ag-grid
+plotly==5.22.0
+pandas==2.2.2
+gunicorn
